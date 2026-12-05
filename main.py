@@ -15,9 +15,9 @@ produce identical output.
 import os
 
 ENTRY = (
-    "Bitcoin closes at $46,200. "
-    "The $44,000 level held after an 11% one-day flush, "
-    "so short-covering lifts it back toward the $46,000 shelf."
+    "Bitcoin closes at $45,900. "
+    "The 11% flush printed a capitulation wick off $44,000, "
+    "and wicks like that snap back halfway before the daily close."
 )
 
 
